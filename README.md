@@ -44,4 +44,6 @@ The concept and utilization justification: - SIEM & Endpoint Detection Automatio
 3. Designed custom detection matrices mapping threat vectors directly to the MITRE ATT&CK framework, facilitating clear auditing of mock brute-force and privilege escalation attacks.
 4. Analyzed raw security telemetry to isolate indicator-of-compromise (IoC) data points, significantly shortening simulated triage and response windows.
 
+11-5-2026: Bought the SSD I needed (THANK GOD FOR NEWEGG)
+
 
