@@ -46,4 +46,4 @@ The concept and utilization justification: - SIEM & Endpoint Detection Automatio
 
 11-5-2026: Bought the SSD I needed (THANK GOD FOR NEWEGG)
 
-
+12-20-2026: A lot has happened. I finally got my Thinkcentre set up, and got a OPNSense VM booted. Besides updates on what I added, I will create other forks to various things
