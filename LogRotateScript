@@ -1,0 +1,18 @@
+/var/log/opnsense.log {
+    daily
+    rotate 7
+    size 100M
+    compress
+    delaycompress
+    missingok
+    notifempty
+    create 0640 syslog adm
+    postrotate
+        /usr/lib/rsyslog/rsyslog-rotate
+    endscript
+}
+
+daily and size 100M rotates the log once a day or sooner if it exceeds 100MB
+rotate 7 keeps 7 rotated archives (opnsense.log.1, opnsense.log.2.gz, etc) and auto deletes the oldest archives
+compress and delaycompress Gzips rotated logs to save disk space and leaves the most recent rotated file uncompressed so the agent finishes reading any trailing lines cleanly
+create 0640 syslog adm and postrotate recreates the file with the exact permissions rsyslog needs and notifies rsyslog to write the fresh file instantly without dropping packets
